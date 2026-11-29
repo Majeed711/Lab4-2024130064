@@ -15,7 +15,7 @@ mvn -B test --file pom.xml
 ## Jenkins任务
 
 1. 创建Freestyle Project，Git源码为本仓库，分支为`*/dev`。
-2. 选择Poll SCM，周期为`H/1 * * * *`。
+2. 选择Poll SCM，周期为`* * * * *`。
 3. 将JDK、Maven和GitHub CLI加入构建环境PATH，复用已有安全认证，不将口令或Token写进仓库。
 4. 运行`sh ci/jenkins-build.sh`。脚本先测试，成功后检查并创建dev到main的普通PR；已有PR时复用其链接。
 5. 发布`target/surefire-reports/*.xml`作为JUnit结果。
