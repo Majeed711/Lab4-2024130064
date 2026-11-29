@@ -22,7 +22,7 @@ public class L2024130064_9_Test {
     /** 测试目的：验证题目给出的三个示例。用例：可行分组、三角形和五边形。 */
     @Test
     void publishedExamples() {
-        assertFalse(solution.possibleBipartition(4, new int[][] {{1, 2}, {1, 3}, {2, 4}}));
+        assertTrue(solution.possibleBipartition(4, new int[][] {{1, 2}, {1, 3}, {2, 4}}));
         assertFalse(solution.possibleBipartition(3, new int[][] {{1, 2}, {1, 3}, {2, 3}}));
         assertFalse(solution.possibleBipartition(5,
                 new int[][] {{1, 2}, {2, 3}, {3, 4}, {4, 5}, {1, 5}}));
