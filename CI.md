@@ -21,3 +21,11 @@ mvn -B test --file pom.xml
 5. 发布`target/surefire-reports/*.xml`作为JUnit结果。
 
 本地实验控制器仅监听loopback，使用非管理员学生账号操作任务；公开仓库通过HTTPS正常校验证书进行检出。
+
+## GitHub Actions实验记录
+
+- [正确版本成功](https://github.com/Majeed711/Lab4-2024130064/actions/runs/46235738514)
+- [故意错误预期导致失败](https://github.com/Majeed711/Lab4-2024130064/actions/runs/46235793952)
+- [恢复正确预期后成功](https://github.com/Majeed711/Lab4-2024130064/actions/runs/46235855368)
+
+失败演示只修改一处测试断言预期；恢复后，源代码和11个测试文件的内容与Lab2正确版本一致。每次提交可通过对应运行记录核对。
