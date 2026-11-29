@@ -19,3 +19,5 @@ mvn -B test
 GitHub Actions在push和pull_request时运行Maven测试。实验会保留正确版本、故意修改测试预期造成失败、恢复正确预期的提交记录。
 
 Jenkins在本地以Poll SCM检查dev分支，测试成功后通过GitHub CLI提交普通PR。
+
+详细配置见[CI运行说明](CI.md)。
